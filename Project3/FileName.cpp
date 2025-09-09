@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-class Fraction
+class fraction
 {
 private:
     int numerator;
@@ -44,7 +44,7 @@ public:
     }
     int GetDen()
     {
-        return numerator;
+        return denominator;
     }
 
 
@@ -52,20 +52,20 @@ public:
 
 int main()
 {
-    Fraction frac;
+    fraction frac;
 
     int Num;
     int Den;
 
     frac.Init();
-    cout << "Your fraction is = ";
+    cout << "Your fraction is: ";
     frac.Print();
 
 
-    cout << "Enter your new numerator: ";
+    cout << "Enter new numerator: ";
     cin >> Num;
     frac.SetNum(Num);
-    cout << "Enter your new denominator: ";
+    cout << "Enter new denominator: ";
     cin >> Den;
     frac.SetDen(Den);
     cout << "Your new fraction is = ";
@@ -76,7 +76,7 @@ int main()
     int n = frac.GetNum();
     cout << n << endl;
 
-    int d = frac.GetNum();
+    int d = frac.GetDen();
     cout << d << endl;
 
 }
